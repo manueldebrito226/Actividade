@@ -20,7 +20,7 @@ let transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
         user: "domingossapanda@gmail.com",
-        pass: process.env.EMAIL_PASS // Use App Password
+        pass: "uueb kozf hoqc cawe" // Use App Password
     }
 });
 
